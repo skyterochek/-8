@@ -1,0 +1,119 @@
+:root {
+  --ink: #161a21;
+  --paper: #f4f5f7;
+  --panel: #e6e9ee;
+  --copper: #d9622b;
+  --copper-dark: #b84e1d;
+  --muted: #5b6472;
+  --nv: #5f8f00;
+  --amd: #c8372a;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+
+body {
+  font-family: "Manrope", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.6;
+}
+
+h1, h2, h3, .logo, .chip-name, .gpu-name {
+  font-family: "Exo 2", Arial, sans-serif;
+  font-weight: 800;
+}
+
+/* ---------- Mobile (за замовчуванням) ---------- */
+
+.site-nav { background: var(--ink); padding: 0.5rem 0; }
+.site-nav .container { flex-direction: column; align-items: flex-start; }
+.site-nav .logo { color: #fff; font-size: 1.5rem; }
+.nav-links { flex-wrap: wrap; }
+.nav-links .nav-link { color: #c9ced6; padding: 0.25rem 0.75rem 0.25rem 0; font-size: 0.95rem; }
+.nav-links .nav-link:hover { color: var(--copper); }
+
+.hero { background: var(--ink); color: #fff; overflow: hidden; }
+.hero-track { display: flex; width: 400%; animation: hero-slide 20s ease-in-out infinite; }
+.hero:hover .hero-track { animation-play-state: paused; }
+.hero-slide { flex: 0 0 25%; padding: 3rem 0; min-height: 440px; display: flex; align-items: center; }
+.hero-slide .container { width: 100%; }
+.hero-title { font-family: "Exo 2", Arial, sans-serif; font-weight: 800; font-size: 2rem; line-height: 1.15; margin-bottom: 1rem; }
+
+@keyframes hero-slide {
+  0%, 22%   { transform: translateX(0); }
+  25%, 47%  { transform: translateX(-25%); }
+  50%, 72%  { transform: translateX(-50%); }
+  75%, 100% { transform: translateX(-75%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-track { animation: none; }
+}
+.hero .lead { color: #c9ced6; margin-bottom: 1.5rem; }
+
+.hero-chip {
+  margin-top: 2rem;
+  border: 2px solid var(--copper);
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  background: repeating-linear-gradient(90deg, #1d222b 0 14px, #161a21 14px 28px);
+}
+.chip-name { display: block; font-size: 2.2rem; color: var(--copper); }
+.chip-spec { color: #c9ced6; }
+
+.btn-accent { background: var(--copper); border-color: var(--copper); color: #fff; font-weight: 700; }
+.btn-accent:hover, .btn-accent:focus { background: var(--copper-dark); border-color: var(--copper-dark); color: #fff; }
+
+.perks { background: var(--copper); color: #fff; padding: 1.25rem 0; }
+.perks strong { font-family: "Exo 2", Arial, sans-serif; font-size: 1.25rem; }
+
+.section { padding: 3rem 0; }
+.section-alt { background: var(--panel); }
+.section h2 { font-size: 1.75rem; margin-bottom: 1.5rem; }
+
+/* Картки без фото: кольорова «шапка» з назвою моделі */
+.gpu-card { position: relative; border: 1px solid #cfd4db; border-radius: 8px; background: #fff; overflow: hidden; }
+.gpu-head { padding: 1.75rem 1rem; text-align: center; color: #fff; }
+.gpu-head.nv { background: var(--nv); }
+.gpu-head.amd { background: var(--amd); }
+.gpu-name { font-size: 1.9rem; letter-spacing: 0.02em; }
+.gpu-card .card-title { font-size: 1.2rem; }
+.gpu-spec { color: var(--muted); font-size: 0.9rem; margin-bottom: 0.5rem; }
+.price { font-family: "Exo 2", Arial, sans-serif; font-weight: 700; font-size: 1.5rem; color: var(--copper-dark); }
+.card-badge { position: absolute; top: 0.75rem; right: 0.75rem; z-index: 1; }
+.progress { height: 0.6rem; }
+.progress-bar { background-color: var(--copper); }
+
+.gpu-table thead th { background-color: var(--ink); color: #fff; white-space: nowrap; }
+
+.list-group-item.active { background-color: var(--ink); border-color: var(--ink); }
+
+/* FAQ на <details> */
+.faq details { background: #fff; border: 1px solid #cfd4db; border-radius: 8px; margin-bottom: 0.75rem; padding: 0 1rem; }
+.faq summary { cursor: pointer; font-weight: 700; padding: 0.9rem 0; }
+.faq details[open] summary { color: var(--copper-dark); }
+.faq details p { margin: 0 0 1rem; }
+
+.form-control:focus { border-color: var(--copper); box-shadow: 0 0 0 0.2rem rgba(217, 98, 43, 0.25); }
+
+.site-footer { background: var(--ink); color: #c9ced6; padding: 1.5rem 0; text-align: center; }
+
+/* ---------- Tablet: від 768px ---------- */
+@media (min-width: 768px) {
+  .site-nav .container { flex-direction: row; align-items: center; }
+  .nav-links .nav-link { padding: 0.5rem 1rem; }
+  .hero-slide { padding: 4rem 0; }
+  .hero-title { font-size: 2.6rem; }
+  .section { padding: 4rem 0; }
+  .section h2 { font-size: 2.1rem; }
+  .site-footer { text-align: left; }
+}
+
+/* ---------- Desktop: від 992px ---------- */
+@media (min-width: 992px) {
+  .hero-slide { padding: 5rem 0; min-height: 460px; }
+  .hero-title { font-size: 3.2rem; }
+  .hero-chip { margin-top: 0; padding: 3rem 1.5rem; }
+  .chip-name { font-size: 3rem; }
+  .section { padding: 5rem 0; }
+}

@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VoltCore — магазин відеокарт</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;700;800&family=Manrope:wght@400;500;700&display=swap&subset=cyrillic" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <nav class="navbar site-nav sticky-top">
+    <div class="container">
+      <a class="navbar-brand logo" href="#top">VoltCore</a>
+      <ul class="nav nav-links">
+        <li class="nav-item"><a class="nav-link" href="#catalog">Каталог</a></li>
+        <li class="nav-item"><a class="nav-link" href="#compare">Порівняння</a></li>
+        <li class="nav-item"><a class="nav-link" href="#delivery">Доставка</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faq">Питання</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacts">Контакти</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Головний блок -->
+  <header class="hero" id="top">
+    <div class="hero-track">
+        <div class="hero-slide">
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-12 col-lg-7">
+                <h1 class="hero-title">Відеокарта для гри, монтажу й 3D</h1>
+                <p class="lead">Підберемо модель під ваш монітор і бюджет. Гарантія 36 місяців, тест на дефекти перед відправленням.</p>
+                <a href="#catalog" class="btn btn-accent btn-lg">Обрати відеокарту</a>
+              </div>
+              <div class="col-12 col-lg-5">
+                <div class="hero-chip">
+                  <span class="chip-name">RTX 4070</span>
+                  <span class="chip-spec">12 ГБ GDDR6X</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-slide">
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-12 col-lg-7">
+                <p class="hero-title">RX 7800 XT: 16 ГБ для важких сцен</p>
+                <p class="lead">Запас пам'яті для 4K-текстур і складного рендеру за помірну ціну.</p>
+                <a href="#catalog" class="btn btn-accent btn-lg">Дивитись у каталозі</a>
+              </div>
+              <div class="col-12 col-lg-5">
+                <div class="hero-chip">
+                  <span class="chip-name">RX 7800 XT</span>
+                  <span class="chip-spec">16 ГБ GDDR6</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-slide">
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-12 col-lg-7">
+                <p class="hero-title">RTX 4090: максимум для професіоналів</p>
+                <p class="lead">Рендер, нейромережі та ігри в 4K без компромісів.</p>
+                <a href="#compare" class="btn btn-accent btn-lg">Порівняти моделі</a>
+              </div>
+              <div class="col-12 col-lg-5">
+                <div class="hero-chip">
+                  <span class="chip-name">RTX 4090</span>
+                  <span class="chip-spec">24 ГБ GDDR6X</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-slide" aria-hidden="true">
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-12 col-lg-7">
+                <p class="hero-title">Відеокарта для гри, монтажу й 3D</p>
+                <p class="lead">Підберемо модель під ваш монітор і бюджет. Гарантія 36 місяців, тест на дефекти перед відправленням.</p>
+                <a href="#catalog" class="btn btn-accent btn-lg" tabindex="-1">Обрати відеокарту</a>
+              </div>
+              <div class="col-12 col-lg-5">
+                <div class="hero-chip">
+                  <span class="chip-name">RTX 4070</span>
+                  <span class="chip-spec">12 ГБ GDDR6X</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Переваги -->
+    <section class="perks">
+      <div class="container">
+        <div class="row text-center g-3">
+          <div class="col-6 col-md-3"><strong>36 міс.</strong><br>гарантія</div>
+          <div class="col-6 col-md-3"><strong>1 день</strong><br>відправлення</div>
+          <div class="col-6 col-md-3"><strong>14 днів</strong><br>на повернення</div>
+          <div class="col-6 col-md-3"><strong>Тест</strong><br>перед відправкою</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Каталог -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <h2>Каталог</h2>
+        <div class="row g-4">
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card gpu-card h-100">
+              <div class="gpu-head nv">
+                <span class="gpu-name">RTX 4060</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title">GeForce RTX 4060</h3>
+                <p class="gpu-spec">8 ГБ GDDR6 · Full HD</p>
+                <p class="card-text">Для сучасних ігор у Full HD та базової роботи з відео.</p>
+                <p class="small mb-1">Продуктивність</p>
+                <div class="progress mb-3" role="progressbar" aria-label="Продуктивність 35%" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width: 35%"></div>
+                </div>
+                <p class="price mt-auto">15 900 ₴</p>
+                <a href="#contacts" class="btn btn-outline-dark w-100">Замовити</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card gpu-card h-100">
+              <span class="badge text-bg-warning card-badge">Вигідно</span>
+              <div class="gpu-head amd">
+                <span class="gpu-name">RX 7700 XT</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title">Radeon RX 7700 XT</h3>
+                <p class="gpu-spec">12 ГБ GDDR6 · 1440p</p>
+                <p class="card-text">Багато пам'яті за свою ціну, добре підходить для 2K-моніторів.</p>
+                <p class="small mb-1">Продуктивність</p>
+                <div class="progress mb-3" role="progressbar" aria-label="Продуктивність 55%" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width: 55%"></div>
+                </div>
+                <p class="price mt-auto">20 500 ₴</p>
+                <a href="#contacts" class="btn btn-outline-dark w-100">Замовити</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card gpu-card h-100">
+              <span class="badge text-bg-danger card-badge">Хіт</span>
+              <div class="gpu-head nv">
+                <span class="gpu-name">RTX 4070</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title">GeForce RTX 4070</h3>
+                <p class="gpu-spec">12 ГБ GDDR6X · 1440p</p>
+                <p class="card-text">Тиха й економна карта для ігор у 2K, рендеру та стрімінгу.</p>
+                <p class="small mb-1">Продуктивність</p>
+                <div class="progress mb-3" role="progressbar" aria-label="Продуктивність 65%" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width: 65%"></div>
+                </div>
+                <p class="price mt-auto">26 800 ₴</p>
+                <a href="#contacts" class="btn btn-outline-dark w-100">Замовити</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card gpu-card h-100">
+              <div class="gpu-head amd">
+                <span class="gpu-name">RX 7800 XT</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title">Radeon RX 7800 XT</h3>
+                <p class="gpu-spec">16 ГБ GDDR6 · 1440p / 4K</p>
+                <p class="card-text">Запас пам'яті для важких текстур і ресурсомістких сцен.</p>
+                <p class="small mb-1">Продуктивність</p>
+                <div class="progress mb-3" role="progressbar" aria-label="Продуктивність 72%" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width: 72%"></div>
+                </div>
+                <p class="price mt-auto">29 900 ₴</p>
+                <a href="#contacts" class="btn btn-outline-dark w-100">Замовити</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card gpu-card h-100">
+              <span class="badge text-bg-success card-badge">Новинка</span>
+              <div class="gpu-head nv">
+                <span class="gpu-name">RTX 4080 Super</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title">GeForce RTX 4080 Super</h3>
+                <p class="gpu-spec">16 ГБ GDDR6X · 4K</p>
+                <p class="card-text">Для ігор у 4K, 3D-анімації та швидкого рендеру.</p>
+                <p class="small mb-1">Продуктивність</p>
+                <div class="progress mb-3" role="progressbar" aria-label="Продуктивність 88%" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width: 88%"></div>
+                </div>
+                <p class="price mt-auto">52 000 ₴</p>
+                <a href="#contacts" class="btn btn-outline-dark w-100">Замовити</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card gpu-card h-100">
+              <div class="gpu-head nv">
+                <span class="gpu-name">RTX 4090</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title">GeForce RTX 4090</h3>
+                <p class="gpu-spec">24 ГБ GDDR6X · 4K / 8K</p>
+                <p class="card-text">Максимум потужності для професійного рендеру та нейромереж.</p>
+                <p class="small mb-1">Продуктивність</p>
+                <div class="progress mb-3" role="progressbar" aria-label="Продуктивність 100%" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width: 100%"></div>
+                </div>
+                <p class="price mt-auto">98 000 ₴</p>
+                <a href="#contacts" class="btn btn-outline-dark w-100">Замовити</a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Порівняння -->
+    <section class="section section-alt" id="compare">
+      <div class="container">
+        <h2>Порівняння моделей</h2>
+        <div class="table-responsive">
+          <table class="table table-striped table-hover gpu-table">
+            <thead>
+              <tr>
+                <th>Модель</th>
+                <th>Пам'ять</th>
+                <th>Живлення</th>
+                <th>Розширення</th>
+                <th>Ціна</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>RTX 4060</td><td>8 ГБ</td><td>115 Вт</td><td>Full HD</td><td>15 900 ₴</td></tr>
+              <tr><td>RX 7700 XT</td><td>12 ГБ</td><td>245 Вт</td><td>2K</td><td>20 500 ₴</td></tr>
+              <tr><td>RTX 4070</td><td>12 ГБ</td><td>200 Вт</td><td>2K</td><td>26 800 ₴</td></tr>
+              <tr><td>RX 7800 XT</td><td>16 ГБ</td><td>263 Вт</td><td>2K / 4K</td><td>29 900 ₴</td></tr>
+              <tr><td>RTX 4080 Super</td><td>16 ГБ</td><td>320 Вт</td><td>4K</td><td>52 000 ₴</td></tr>
+              <tr><td>RTX 4090</td><td>24 ГБ</td><td>450 Вт</td><td>4K / 8K</td><td>98 000 ₴</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Доставка -->
+    <section class="section" id="delivery">
+      <div class="container">
+        <h2>Доставка та гарантія</h2>
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <div class="list-group">
+              <div class="list-group-item active">Способи доставки</div>
+              <div class="list-group-item">Нова пошта: відділення або поштомат</div>
+              <div class="list-group-item">Кур'єр до дверей</div>
+              <div class="list-group-item">Самовивіз у Вінниці</div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="list-group">
+              <div class="list-group-item active">Оплата</div>
+              <div class="list-group-item">Карткою онлайн</div>
+              <div class="list-group-item">Накладений платіж</div>
+              <div class="list-group-item">Безготівково для бізнесу</div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="alert alert-warning mb-0" role="alert">
+              <h3 class="h6 alert-heading">Важливо</h3>
+              Перед замовленням перевірте блок живлення: для RTX 4090 потрібно від 850 Вт.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Питання (без JavaScript, через details) -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <h2>Часті питання</h2>
+        <div class="faq">
+          <details open>
+            <summary>Скільки пам'яті потрібно для 2K?</summary>
+            <p>Для сучасних ігор у 2K комфортно від 12 ГБ. Для 4K і складного рендеру краще 16 ГБ і більше.</p>
+          </details>
+          <details>
+            <summary>Чи підійде карта до мого блока живлення?</summary>
+            <p>Потужність вказана в таблиці порівняння. Додайте до неї запас приблизно 150–200 Вт на решту комплектуючих.</p>
+          </details>
+          <details>
+            <summary>Чи можна повернути відеокарту?</summary>
+            <p>Так, протягом 14 днів, якщо карта не мала слідів використання та збережено упаковку.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакти -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-12 col-lg-5">
+            <h2>Контакти</h2>
+            <p>Не знаєте, яка карта підійде? Напишіть, і ми підберемо варіант.</p>
+            <p class="mb-1"><strong>Телефон:</strong> +380 00 000 00 00</p>
+            <p class="mb-1"><strong>Email:</strong> info@voltcore.example</p>
+            <p><strong>Адреса:</strong> м. Вінниця, вул. Прикладна, 1</p>
+          </div>
+          <div class="col-12 col-lg-7">
+            <form>
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label for="name" class="form-label">Ім'я</label>
+                  <input type="text" class="form-control" id="name" placeholder="Ваше ім'я">
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="email" placeholder="name@example.com">
+                </div>
+                <div class="col-12">
+                  <label for="msg" class="form-label">Повідомлення</label>
+                  <textarea class="form-control" id="msg" rows="4" placeholder="Який монітор і бюджет?"></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-accent">Надіслати</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Підвал -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="mb-0">© 2026 VoltCore. Навчальний проєкт.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
